@@ -1,0 +1,12 @@
+.body{
+    color:blueviolet;
+    text-align:center;
+    font-size:medium;
+    font-style:italic;
+    text-decoration:underline;
+    text-decoration-color:azure;
+    text-decoration:wavy;
+    text-transform:capitalize;
+    text-shadow:20px 15px 10px gray;
+
+}

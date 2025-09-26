@@ -1,0 +1,46 @@
+
+*{
+margin:0;
+padding:none;
+}
+
+.navbar{
+     
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    padding:10px;
+    
+
+}
+.navbar ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+.aniket{
+    display:flex;
+    justify-content:space-evenly;
+    padding:20px;
+    align-items:center;
+     
+}
+.name ul{
+    display:flex;
+    gap:50px;
+    list-style:none;
+    
+}
+.dot ul{
+       display:flex;
+       gap:50px;
+       list-style:none;
+}
+header{
+    color:antiquewhite;
+    background-image:url(aniket3.jpeg);
+    height: 700px;
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+

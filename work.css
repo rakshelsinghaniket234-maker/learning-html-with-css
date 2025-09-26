@@ -1,0 +1,11 @@
+
+.aniket{
+    display:flex;
+    justify-content:space-evenly;
+    padding:20px;
+    align-items:center;
+    background-color:aqua;
+}
+.dot{
+    background-color:aquamarine;
+}
