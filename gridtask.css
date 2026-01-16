@@ -1,0 +1,26 @@
+.wrapper{
+    height:100vh;
+    display:grid;
+    grid-template-columns: repeat(3,auto);
+    gap:30px;
+}
+.wrapper div{
+    background-color: brown;
+    border:2px solid black;
+}
+.ch1{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.ch2{
+    grid-row-start:2;
+    grid-row-end:4;
+}
+.ch3{
+    grid-column-start:2;
+    grid-column-end:4;
+}
+.ch6{
+    grid-column-start:1;
+    grid-column-end:4
+}

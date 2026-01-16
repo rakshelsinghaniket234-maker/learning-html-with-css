@@ -1,0 +1,62 @@
+body {
+  background-color: #9c8e0d;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.store {
+  text-align: center;
+  background-color: #ffb733;
+  margin: 50px auto;
+  padding: 20px;
+  width: 80%;
+  border-radius: 20px;
+}
+
+h1 {
+  color: black;
+  font-size: 2em;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+.name {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.watch-card{
+   background-color:black;
+   color:whitesmoke;
+   width:250px;
+   border: radius 14px;
+   padding: 9px;
+   text-align:center;
+  
+}
+.watch-card img{
+    width: 250px;
+    height: 250px;
+    border-radius:50%;
+    background-color:white;
+    margin: 10px;
+}
+.watch-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: white;
+  margin: 10px 0;
+}
+button{
+  background-color: white;
+  color:blue;
+  border:none;
+  border-radius: 15px;
+  padding:8px 15px;
+  cursor:pointer;/*ye btata hai ki yeh clickable button hai*/
+}
+button:hover{
+  background-color: lightblue;
+}
